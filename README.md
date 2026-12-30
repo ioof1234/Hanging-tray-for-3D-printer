@@ -63,3 +63,7 @@ The target was 2 times the load. The wall, the anchors and poor layer bonding ar
 | 50 N tug on the front, 4 kg of bottles | 2.23 |
 | 80 N knee bump from below, empty | 2.16 |
 | 4 kg for 10 years at 30 C | 2.82, sagging about 1.1 mm |
+
+## License
+
+Designed by [ioof1234](https://github.com/ioof1234). Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See `LICENSE`.
