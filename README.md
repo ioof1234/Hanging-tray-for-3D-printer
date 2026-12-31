@@ -2,7 +2,9 @@
 
 A decorative wall tray for bottles, tubes and jars. It hangs on the wall under a bathroom counter, so the countertop and mirror stay clear. It prints in one piece with no supports.
 
-> **Untested design.** The strength figures below come from simulation only. Nobody has built or load-tested this tray yet. Have someone qualified check the design and the wall fixing before you hang it, especially if it will hold glass.
+![Finished white tray with flower cut-outs and arches along the front](hanging-tray.jpg)
+
+> **Untested design.** The strength figures below come from simulation only. The tray has been printed, but not load-tested yet. Have someone qualified check the design and the wall fixing before you hang it, especially if it will hold glass.
 
 ## Files
 
